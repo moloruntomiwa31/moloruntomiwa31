@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hey there! I'm Oloruntomiwa 👋</h1>
-  <p><strong>Frontend Engineer | Building Premium Web Experiences with Vue, Nuxt, React, & Next.js</strong></p>
-  
+  <p><strong>Frontend Developer · Vue, Nuxt, React & Next.js · Lagos, Nigeria</strong></p>
+
   <p align="center">
     <a href="https://x.com/_tomthegrapher" target="_blank">
       <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" height="25" alt="twitter logo" />
@@ -19,45 +19,41 @@
 
 ---
 
-### 👩‍💻 About Me
+### 👨‍💻 About Me
 
-I am a passionate **Frontend Developer** dedicated to building responsive, highly interactive, and visually stunning user interfaces. Currently, I am expanding my skill set to encompass full-stack development.
+- 💼 Frontend Developer Intern at **Stranerd**, building components and integrations
+- 🎓 B.Sc. Pure Mathematics, **University of Lagos** (2021–2026)
+- 🌱 Learning **React Native** and **machine learning**
+- 📫 Open to frontend roles · Remote or Lagos, Nigeria
+- 🎬 Off-duty: [content creation](https://www.youtube.com/@vybnhq), [photography](https://tomthegrapher.vercel.app/) and teaching maths at Mathbridge Academy
 
-- 🔭 **Current Focus**: Architecting the frontend interfaces for [RailSwitch](https://github.com/mayowa-sys/railswitch) (Merchant Dashboard & Customer Portal) using **React**, **Next.js (App Router)**, and **Tailwind CSS** for the Nomba Hackathon 2026.
-- ⚡ **Frontend Stack**: Highly proficient in **Vue.js**, **Nuxt.js**, **React**, and **Next.js**.
-- 🚀 **Exploring**: Diving into **Svelte**, **SvelteKit**, and learning backend frameworks to build end-to-end applications.
-- 🎬 **Off-Duty**: When I'm not coding, you'll find me watching movies, catching up on football, cooking, or vibing to good music.
+### 🚀 Recent Work
+
+- **[Venuza](https://venuza-31.vercel.app/)**: event discovery and ticketing with Paystack and QR check-in ([code](https://github.com/moloruntomiwa31/venuza))
+- **[Sentinel](https://github.com/moloruntomiwa31/sentinel-frontend)**: AI hospital management · 🏆 Tech Visionary Award, Cavista Hackathon 2026
+- **[MobiMaternity](https://github.com/moloruntomiwa31/mobi-maternity-frontend)**: AI maternal-health platform · 🥈 2nd place, Fusion Tech Fest 2024
+- **[RailSwitch](https://github.com/mayowa-sys/railswitch)**: multi-tenant SaaS dashboard and customer portal
 
 ---
 
-### 🛠️ Languages & Tools
+### 🛠️ Stack
 
-<h4 align="left">Frameworks & Libraries</h4>
 <div align="left">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="35" alt="react logo" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" height="35" alt="nextjs logo" />
-  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" height="35" alt="vue logo" />
-  <img src="https://img.shields.io/badge/Nuxt.js-00C58E?style=for-the-badge&logo=nuxtdotjs&logoColor=white" height="35" alt="nuxt logo" />
-  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" height="35" alt="svelte logo" />
-</div>
-
-<h4 align="left">Languages & Styling</h4>
-<div align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="35" alt="javascript logo" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" height="35" alt="typescript logo" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" height="35" alt="html5 logo" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" height="35" alt="css3 logo" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" height="35" alt="tailwindcss logo" />
-  <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" height="35" alt="sass logo" />
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" height="35" alt="bootstrap logo" />
-</div>
-
-<h4 align="left">Backend & Tools</h4>
-<div align="left">
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" height="35" alt="firebase logo" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="35" alt="git logo" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="35" alt="github logo" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" height="35" alt="vscode logo" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="30" alt="react logo" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" height="30" alt="nextjs logo" />
+  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" height="30" alt="vue logo" />
+  <img src="https://img.shields.io/badge/Nuxt.js-00C58E?style=for-the-badge&logo=nuxtdotjs&logoColor=white" height="30" alt="nuxt logo" />
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" height="30" alt="svelte logo" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="30" alt="react native logo" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" height="30" alt="typescript logo" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="30" alt="javascript logo" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="30" alt="python logo" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" height="30" alt="tailwindcss logo" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" height="30" alt="nodejs logo" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" height="30" alt="supabase logo" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" height="30" alt="firebase logo" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" height="30" alt="postgresql logo" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="30" alt="git logo" />
 </div>
 
 ---
